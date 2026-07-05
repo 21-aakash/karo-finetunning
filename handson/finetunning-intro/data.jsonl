@@ -1,0 +1,50 @@
+{"prompt":"### Instruction:\nGet the average CPU usage for the last hour.\n### Input:\n\n### Response:","completion":"avg(rate(cpu_usage[1h]))"}
+{"prompt":"### Instruction:\nShow memory usage for all servers.\n### Input:\n\n### Response:","completion":"sum by (instance) (memory_usage)"}
+{"prompt":"### Instruction:\nFind the maximum disk read rate in the past 30 minutes.\n### Input:\n\n### Response:","completion":"max_over_time(disk_read_rate[30m])"}
+{"prompt":"### Instruction:\nList all active pods.\n### Input:\n\n### Response:","completion":"count(kube_pod_status_phase{phase=\"Running\"})"}
+{"prompt":"### Instruction:\nGet the error rate for HTTP requests.\n### Input:\n\n### Response:","completion":"sum(rate(http_requests_total{status=~\"5..\"}[5m]))"}
+{"prompt":"### Instruction:\nShow network traffic for node1.\n### Input:\n\n### Response:","completion":"sum(rate(node_network_receive_bytes_total{instance=\"node1\"}[5m]))"}
+{"prompt":"### Instruction:\nGet the number of restarts for all containers.\n### Input:\n\n### Response:","completion":"sum by (container) (container_restart_count)"}
+{"prompt":"### Instruction:\nShow the average response time for API calls.\n### Input:\n\n### Response:","completion":"avg(rate(api_response_time_seconds_sum[5m]) / rate(api_response_time_seconds_count[5m]))"}
+{"prompt":"### Instruction:\nFind the minimum available memory in the last 10 minutes.\n### Input:\n\n### Response:","completion":"min_over_time(memory_available[10m])"}
+{"prompt":"### Instruction:\nGet the total number of HTTP requests.\n### Input:\n\n### Response:","completion":"sum(http_requests_total)"}
+{"prompt":"### Instruction:\nShow CPU usage for database servers only.\n### Input:\n\n### Response:","completion":"sum by (instance) (cpu_usage{role=\"database\"})"}
+{"prompt":"### Instruction:\nFind the average load for all nodes.\n### Input:\n\n### Response:","completion":"avg(node_load1)"}
+{"prompt":"### Instruction:\nGet the count of failed jobs.\n### Input:\n\n### Response:","completion":"sum(job_failed_total)"}
+{"prompt":"### Instruction:\nShow disk usage percentage for each server.\n### Input:\n\n### Response:","completion":"100 * (node_filesystem_size - node_filesystem_free) / node_filesystem_size"}
+{"prompt":"### Instruction:\nList all services with high latency.\n### Input:\n\n### Response:","completion":"topk(5, avg_over_time(service_latency_seconds[5m]))"}
+{"prompt":"### Instruction:\nGet the rate of incoming requests per minute.\n### Input:\n\n### Response:","completion":"sum(rate(incoming_requests_total[1m]))"}
+{"prompt":"### Instruction:\nShow the number of active users.\n### Input:\n\n### Response:","completion":"count(active_user_sessions)"}
+{"prompt":"### Instruction:\nFind the maximum temperature recorded today.\n### Input:\n\n### Response:","completion":"max_over_time(temperature[24h])"}
+{"prompt":"### Instruction:\nGet the average memory usage for web servers.\n### Input:\n\n### Response:","completion":"avg(memory_usage{role=\"web\"})"}
+{"prompt":"### Instruction:\nShow the number of successful logins.\n### Input:\n\n### Response:","completion":"sum(login_success_total)"}
+{"prompt":"### Instruction:\nFind the minimum CPU usage in the last 5 minutes.\n### Input:\n\n### Response:","completion":"min_over_time(cpu_usage[5m])"}
+{"prompt":"### Instruction:\nGet the total disk write operations.\n### Input:\n\n### Response:","completion":"sum(disk_write_ops_total)"}
+{"prompt":"### Instruction:\nShow the average network latency.\n### Input:\n\n### Response:","completion":"avg(network_latency_seconds)"}
+{"prompt":"### Instruction:\nList all pods with restart count greater than 3.\n### Input:\n\n### Response:","completion":"kube_pod_container_status_restarts_total > 3"}
+{"prompt":"### Instruction:\nGet the error count for database queries.\n### Input:\n\n### Response:","completion":"sum(db_query_errors_total)"}
+{"prompt":"### Instruction:\nShow the number of running containers.\n### Input:\n\n### Response:","completion":"count(container_running_total)"}
+{"prompt":"### Instruction:\nFind the average disk usage for the last 6 hours.\n### Input:\n\n### Response:","completion":"avg_over_time(disk_usage[6h])"}
+{"prompt":"### Instruction:\nGet the total number of API calls.\n### Input:\n\n### Response:","completion":"sum(api_calls_total)"}
+{"prompt":"### Instruction:\nShow the maximum memory usage for node2.\n### Input:\n\n### Response:","completion":"max_over_time(memory_usage{instance=\"node2\"}[1h])"}
+{"prompt":"### Instruction:\nList all services with error rate above 1%.\n### Input:\n\n### Response:","completion":"service_error_rate > 0.01"}
+{"prompt":"### Instruction:\nGet the average CPU temperature.\n### Input:\n\n### Response:","completion":"avg(cpu_temperature)"}
+{"prompt":"### Instruction:\nShow the number of HTTP 404 errors.\n### Input:\n\n### Response:","completion":"sum(http_requests_total{status=\"404\"})"}
+{"prompt":"### Instruction:\nFind the minimum disk space available.\n### Input:\n\n### Response:","completion":"min(node_filesystem_free)"}
+{"prompt":"### Instruction:\nGet the total network packets sent.\n### Input:\n\n### Response:","completion":"sum(node_network_transmit_packets_total)"}
+{"prompt":"### Instruction:\nShow the average uptime for all servers.\n### Input:\n\n### Response:","completion":"avg(node_time_seconds)"}
+{"prompt":"### Instruction:\nList all pods in pending state.\n### Input:\n\n### Response:","completion":"count(kube_pod_status_phase{phase=\"Pending\"})"}
+{"prompt":"### Instruction:\nGet the rate of failed logins per minute.\n### Input:\n\n### Response:","completion":"sum(rate(login_failed_total[1m]))"}
+{"prompt":"### Instruction:\nShow the maximum CPU usage for web servers.\n### Input:\n\n### Response:","completion":"max(cpu_usage{role=\"web\"})"}
+{"prompt":"### Instruction:\nFind the average disk read rate for node3.\n### Input:\n\n### Response:","completion":"avg(disk_read_rate{instance=\"node3\"})"}
+{"prompt":"### Instruction:\nGet the total number of running jobs.\n### Input:\n\n### Response:","completion":"sum(job_running_total)"}
+{"prompt":"### Instruction:\nShow the minimum network latency recorded.\n### Input:\n\n### Response:","completion":"min(network_latency_seconds)"}
+{"prompt":"### Instruction:\nList all containers with memory usage above 500MB.\n### Input:\n\n### Response:","completion":"container_memory_usage_bytes > 500*1024*1024"}
+{"prompt":"### Instruction:\nGet the average disk write rate for the last 2 hours.\n### Input:\n\n### Response:","completion":"avg_over_time(disk_write_rate[2h])"}
+{"prompt":"### Instruction:\nShow the number of active database connections.\n### Input:\n\n### Response:","completion":"sum(db_active_connections)"}
+{"prompt":"### Instruction:\nFind the maximum load for node4.\n### Input:\n\n### Response:","completion":"max(node_load1{instance=\"node4\"})"}
+{"prompt":"### Instruction:\nGet the total number of successful API responses.\n### Input:\n\n### Response:","completion":"sum(api_response_success_total)"}
+{"prompt":"### Instruction:\nShow the average CPU usage for all containers.\n### Input:\n\n### Response:","completion":"avg(container_cpu_usage_seconds_total)"}
+{"prompt":"### Instruction:\nList all services with request rate above 100 per second.\n### Input:\n\n### Response:","completion":"service_request_rate > 100"}
+{"prompt":"### Instruction:\nGet the minimum memory usage for node5.\n### Input:\n\n### Response:","completion":"min(memory_usage{instance=\"node5\"})"}
+{"prompt":"### Instruction:\nShow the total disk space used by all servers.\n### Input:\n\n### Response:","completion":"sum(node_filesystem_size - node_filesystem_free)"}

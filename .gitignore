@@ -1,0 +1,14 @@
+# Virtual environments
+.env
+.venv/
+venv/
+env/
+
+# Notes folders
+notes/
+**/notes/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
